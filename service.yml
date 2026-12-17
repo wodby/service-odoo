@@ -12,16 +12,16 @@ labels:
 options:
 - version: '20'
   default: true
-  tag: 20-r9
-  digest: sha256:7ead452f4768d64e94b6d0254436a283d49544040c15bdfb7ff73ee47c9692ca
+  tag: 20-r10
+  digest: sha256:82ac56b62568f65c9f253e8bb13fd5bb881b1d76d754fc29b414139ca0896f97
   eol: '2029-10-01T00:00:00+00:00'
 - version: '19'
-  tag: 19-r9
-  digest: sha256:06268b8cab9cbd5d4b2553720ebf9d0f74aed8cee74a1131a16adf9c35bd65e9
+  tag: 19-r10
+  digest: sha256:097670a9148f1d2a9295da4e2d209de14d6166d29343bc5fd66dd2db49c2fee0
   eol: '2028-10-01T00:00:00+00:00'
 - version: '18'
-  tag: 18-r9
-  digest: sha256:7b727812ade82057578e7090a053244bab9363ec3a5a26be11964dde09b079d9
+  tag: 18-r10
+  digest: sha256:2572521d3581b6a884db4c6d83b2fa9ba8b82c98ac681357822b4068e9279315
   eol: '2027-10-01T00:00:00+00:00'
 
 # Both ports are private: the Odoo Nginx service is the public entry point and
